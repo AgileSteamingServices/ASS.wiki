@@ -1,4 +1,4 @@
-# Agile Steaming Services
+# Agile Streaming Services
 ASS敏捷流媒体服务是集多协议音视频接入、流媒体转发、视频转码、流媒体点播、直播、语音对讲于一体的专业流媒体服务软件。
 ASS的目标就是降低流媒体应用的门槛，帮忙众多开发者获得敏捷、专业的流媒体应用能力。
 
